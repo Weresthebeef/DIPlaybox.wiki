@@ -7,6 +7,7 @@
 - [[Viewer Support|Viewer-Support]]
 - [[Lua and DNAX|Lua-and-DNAX]]
 - [[SX and SLNG|SX-and-SLNG]]
+- [[XLDB Tables and Localization|XLDB-and-Localization]]
 - [[OCT Containers|OCT-Containers]]
 - [[Animation Aliases and Graphs|Animation-Aliases-and-Graphs]]
 - [[Meshes and Skinning|Meshes-and-Skinning]]

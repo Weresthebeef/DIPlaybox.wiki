@@ -22,6 +22,7 @@ DIPlaybox is a Windows archive browser for Disney Infinity research. This wiki d
 - [[Materials and Textures|Materials-and-Textures]]
 - [[Audio and Video|Audio-and-Video]]
 - [[Gameplay Configuration|Gameplay-Configuration]]
+- [[XLDB Tables and Localization|XLDB-and-Localization]]
 
 ## Research standards
 

@@ -22,4 +22,8 @@ The reviewed Baloo DNA separates animation aliases, blend times, skirt visibilit
 
 Different files configure base material swaps, skin shader changes, clone trails, hit effects, connected choreographies, state-triggered messages and splashes. These data files do not introduce arbitrary missing native engine implementations.
 
+## Input control tables
+
+The reviewed `controls/controls.zip` contains XLDB databases with input/layer references and condition expressions. These are control-routing data, not localization-only files. See [[XLDB Tables and Localization|XLDB-and-Localization]] for inspected evidence and the separate DCT language resources.
+
 Related: [[Breeze Mod Findings|Breeze-Mod-Findings]].
