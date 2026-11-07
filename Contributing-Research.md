@@ -1,5 +1,7 @@
 # Contributing research
 
+For code, algorithms, metadata or research learned from someone else, include the author/source, version and exact contribution. Distinguish adapted work from reference-only comparisons. See [[Attribution Guide|Attribution-Guide]] and add or correct its entry in the [[Research Source Ledger|Research-Source-Ledger]].
+
 Use the repository's issue tracker for findings and proposed corrections. Start with a reproducible specimen description rather than a broad claim that a format is solved.
 
 ## Finding template

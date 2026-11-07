@@ -2,6 +2,8 @@
 
 DIPlaybox is a Windows archive browser for Disney Infinity research. This wiki documents file roles, verified structures, dependency chains and the limits of the available decoders.
 
+This work builds on community tools, research and supplied material. See [[Credits and References|Credits-and-References]] and the [[Research Source Ledger|Research-Source-Ledger]] for original contributors and how their work was used.
+
 **Research snapshot: November 6, 2026.** The public repository README currently describes the archive-only prototype. A newer local development build adds the Lua viewer described here; do not assume every feature below is included in the public branch or a downloadable release.
 
 ## Start here

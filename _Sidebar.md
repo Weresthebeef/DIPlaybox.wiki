@@ -20,3 +20,5 @@
 - [[Evidence and Method|Evidence-and-Method]]
 - [[Contributing Research|Contributing-Research]]
 - [[Credits and References|Credits-and-References]]
+- [[Research Source Ledger|Research-Source-Ledger]]
+- [[Attribution Guide and Open Questions|Attribution-Guide]]
